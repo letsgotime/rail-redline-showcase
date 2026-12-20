@@ -4,7 +4,7 @@
 
 RAIL Redline is a copy editing and contract redline tool from Paddock20. Paste a draft and RAIL rewrites it in your voice for where it is going, and it also drafts or redlines contracts.
 
-<p align="center"><img src="assets/badges/copy-rewrite.svg" alt="Copy rewrite" height="28"> <img src="assets/badges/legal-draft.svg" alt="Legal draft" height="28"> <img src="assets/badges/contract-redline.svg" alt="Contract redline" height="28"> <img src="assets/badges/search-grounded.svg" alt="Search grounded" height="28"></p>
+<p align="center"><img src="assets/badges/copy-rewrite.svg" alt="Copy rewrite" height="32"> <img src="assets/badges/legal-draft.svg" alt="Legal draft" height="32"> <img src="assets/badges/contract-redline.svg" alt="Contract redline" height="32"> <img src="assets/badges/search-grounded.svg" alt="Search grounded" height="32"></p>
 
 <h3><img src="assets/head-before-now.png" alt="Before and now" width="100%"></h3>
 
