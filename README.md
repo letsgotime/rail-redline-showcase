@@ -63,7 +63,7 @@ RAIL Redline is a copy editing and contract redline tool from Paddock20, and it 
 
 RAIL Redline is not legal advice.
 
-Want something like this built? Book a Fit Call for $249 at [paddock20.com/discovery](https://paddock20.com/discovery), or email [hello@paddock20.com](mailto:hello@paddock20.com).
+Want something like this built? Book a Fit Call for $249 at [paddock20.com/discovery](https://paddock20.com/discovery), or email [hello@paddock20.com](mailto:hello@paddock20.com). See [website development services](https://paddock20.com/website-development).
 
 ---
 
